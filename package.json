@@ -1,0 +1,12 @@
+{
+  "name": "system-corruption",
+  "version": "1.0.0",
+  "main": "script.js",
+  "bin": "script.js",
+  "dependencies": {
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "multer": "^2.0.2",
+    "path": "^0.12.7"
+  }
+}
